@@ -1,0 +1,1 @@
+.project--powder{grid-template-columns:.75fr 1.25fr;background:#693b3d;color:#f2e6dc}.project--powder .project-cover{order:2}.project--powder .project-info>p:first-child{color:#d3ada5}@media(max-width:700px){.project--powder .project-cover{order:0}}
