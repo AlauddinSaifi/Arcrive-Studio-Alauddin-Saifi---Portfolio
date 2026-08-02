@@ -6,7 +6,7 @@ This is a static, responsive portfolio website based on the supplied PDF.
 
 - Update page copy and links in `index.html`.
 - Adjust colors, spacing, and type in `styles.css`.
-- Replace image files in `assets/` while keeping the same filenames, or update their paths in `index.html`.
+- Replace image files in `assets/hq` while keeping the same filenames, or update their paths in `index.html`.
 
 ## Preview or publish
 
